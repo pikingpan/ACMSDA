@@ -1,0 +1,18 @@
+# Reference environment where every number in the manuscript was produced.
+#   Python 3.11.8 (Windows 11), RTX 4060 Laptop 8 GB, 31.7 GB RAM.
+#
+# torch was installed from the CUDA 12.6 wheel index, i.e. 2.14.0+cu126.
+# A CPU-only torch is sufficient for every analysis step (the manuscript's
+# Appendix A.3 states that all reported analyses are CPU-only and run on
+# cached per-layer features); a GPU is needed only to produce new
+# trajectories with train_trajectory.py.
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.1
+torch==2.14.0
+open-clip-torch==3.3.0
+huggingface-hub==1.32.0
+pillow==12.3.0
+pyarrow==25.0.1
+requests==2.34.2
+httpx==0.28.1
